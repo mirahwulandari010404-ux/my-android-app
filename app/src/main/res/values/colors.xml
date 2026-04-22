@@ -1,0 +1,19 @@
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Warna tema -->
+    <color name="backgroundLight">#F5F5F5</color>
+    <color name="backgroundDark">#121212</color>
+
+    <color name="cardLight">#FFFFFF</color>
+    <color name="cardDark">#1E1E1E</color>
+
+    <color name="textPrimaryLight">#222222</color>
+    <color name="textPrimaryDark">#FFFFFF</color>
+
+    <color name="textSecondaryLight">#777777</color>
+    <color name="textSecondaryDark">#DDDDDD</color>
+
+    <color name="accent">#FF9800</color> <!-- Warna tombol operator -->
+</resources>
